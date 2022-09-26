@@ -1,4 +1,3 @@
-# What this node does
 Control your shading and blinds with the help of this node. Connect window switches and push buttons. Configure automatic movement and security measures.
 
 # Getting started

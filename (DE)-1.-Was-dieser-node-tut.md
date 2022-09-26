@@ -1,4 +1,3 @@
-# Was der node tut
 Steuere Deine Beschattung mit diesem Node. Verbinde Fensterschalter und Taster. Konfiguriere automatische Bewegungen und Sicherheitsmaßnahmen.
 
 # Los geht's
