@@ -13,6 +13,3 @@ Warnings and errors will be sent both to the integrated Node-RED debugger and th
 Please contact me, if you have any question. Let me know, if something is not clear or you have found a bug, a typo or something else. I'm happy for any opportunity to improve the solutions, as I use them by myself.
 - [Raise an issue on GitHub](https://rebrand.ly/wasfiit)
 - [Talk to me in Discord](https://rebrand.ly/cb4glqq)
-
-# If you're satisfied
-<a href="https://rebrand.ly/zm4k1c6" target="_blank"><img src="../../files/bmc-white-button.png" alt="Buy me a coffee" width="300"/></a>
