@@ -1,8 +1,8 @@
 # English
-* [What this node does](en/start)
-* [Setting up the node](en/node)
-* [Setting up a configuration](en/configuration)
-* [Warning and error codes](en/warnings_errors)
+* [What this node does](EN-Start.md)
+* [Setting up the node](EN-node.md)
+* [Setting up a configuration](EN-Configuration.md)
+* [Warning and error codes](EN-Warnings-And-Errors.md)
 # Deutsch
 * [Was dieser node tut](de/start.md)
 * [Aufsetzen des nodes](de/node.md)
