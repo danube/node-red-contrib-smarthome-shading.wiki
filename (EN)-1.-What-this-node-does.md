@@ -2,12 +2,12 @@ Control your shading and blinds with the help of this node. Connect window switc
 
 # Getting started
 There are only a few parameters, which you can set to every node individually. Most parameters are collected in a parameter set called "shading configuration". You can create multiple such shading configuration sets and then assign various shading nodes.
-- [Learn here about the node parameters]((EN)-2.-node.md)
-- [Learn here about the shading configuration parameters]((EN)-3.-Configuration.md)
+- [Learn here about the node parameters]((EN)-2.-node)
+- [Learn here about the shading configuration parameters]((EN)-3.-Configuration)
 
 ## Warning and error codes
 Warnings and errors will be sent both to the integrated Node-RED debugger and the terminal, so it may be a good idea to have focus to at least one of them. If a warning or an error happens, it will be sent to there with a leading identifier. This starts either with "W" for warnings or "E" for errors. Example: "E007: Invalid James Bond detected, replace!".
-- [Here's the list of codes supported by this node.]((EN)-4.-Warnings-and-errors.md)
+- [Here's the list of codes supported by this node.]((EN)-4.-Warnings-and-errors)
 
 ## Questions or wishes
 Please contact me, if you have any question. Let me know, if something is not clear or you have found a bug, a typo or something else. I'm happy for any opportunity to improve the solutions, as I use them by myself.
