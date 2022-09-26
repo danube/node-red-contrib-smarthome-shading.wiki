@@ -5,7 +5,7 @@ Falls das Feld leer gelassen wird, wird am Board "Shading" angezeigt. Andernfall
 
 ### Configuration
 Verwende das Dropdown Feld, um entweder ein bestehendes Konfigurationsset zu verwenden oder ein neues zu erstellen.
-- [Erfahre mehr über die shading configuration Parameter]((DE)-3.-Konfiguration.md)
+- [Erfahre mehr über die shading configuration Parameter]((DE)-3.-Konfiguration)
 
 ### Debugging
 Falls dies aktiviert ist, werden zusätzliche Meldungen im Node-RED Logbuch sowie in der Debugging Konsole angezeigt.
