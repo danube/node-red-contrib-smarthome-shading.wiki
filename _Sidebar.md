@@ -1,5 +1,5 @@
 # English
-* [What this node does](en-start)
+* [What this node does](en/start)
 * [Setting up the node](en-node.md)
 * [Setting up a configuration](en-configuration.md)
 * [Warning and error codes](en-warnings_errors.md)
