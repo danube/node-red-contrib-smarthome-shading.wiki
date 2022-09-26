@@ -2,8 +2,8 @@ Steuere Deine Beschattung mit diesem Node. Verbinde Fensterschalter und Taster. 
 
 # Los geht's
 Es gibt nur wenige Parameter, die Du dem Node selbst vergeben kannst. Die meisten Parameter sind in den sogenannten "shading configuration" Parameter zusammengefasst. Du kannst mehrere solcher Parameter-Sets erstellen und diese dann unterschiedlichen Nodes zuweisen.
-- [Erfahre mehr über die Node Parameter]((DE)-2.-node.md)
-- [Erfahre mehr über die shading configuration Parameter]((DE)-3.-Konfiguration.md)
+- [Erfahre mehr über die Node Parameter]((DE)-2.-node)
+- [Erfahre mehr über die shading configuration Parameter]((DE)-3.-Konfiguration)
 
 ## Warnungs- und Fehlercodes
 Warnungen und Fehler werden sowohl an das Node-RED Logbuch als auch die Debugging Konsole gesendet. Es ist also eine gute Idee, immer eines davon im Auge zu behalten. Falls ein Ereignis eintritt, wird ein kurzer Text mit einer vorangestellten Identifikationsziffer ausgegeben. Diese startet entweder mit einem "W" für Warnungen oder "E" für Fehler (Error). Beispiel: "E007: Ungültiger James Bond erkant, ersetzen!".
