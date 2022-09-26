@@ -8,3 +8,5 @@
 * [Aufsetzen des nodes](de-node.md)
 * [Erstellen einer Konfiguration](de-configuration.md)
 * [Warnung- und Fehler-Codes](de-warnings_errors.md)
+# Experimental
+* [Some fancy page](somefancypage.md)
