@@ -3,6 +3,7 @@
 * [Setting up the node](EN-node.md)
 * [Setting up a configuration](EN-Configuration.md)
 * [Warning and error codes](EN-Warnings-And-Errors.md)
+* [[SOME]]
 # Deutsch
 * [Was dieser node tut](de/start.md)
 * [Aufsetzen des nodes](de/node.md)
