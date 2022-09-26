@@ -14,9 +14,6 @@ Bitte kontaktiere mich, wenn Du irgendwelche Fragen hast. Lass mich wissen, wenn
 - [Erstelle einen Issue auf GitHub](https://rebrand.ly/wasfiit)
 - [schreibe mit mir auf Discord](https://rebrand.ly/cb4glqq)
 
-# Wenn Du meine Arbeit magst
-<a href="https://rebrand.ly/zm4k1c6" target="_blank"><img src="../../files/bmc-white-button.png" alt="Spendiere mir einen Kaffee" width="300"/></a>
-
 // TODO
 BMAC Bild
 Jeder Sensor sollte vor Produktivitätsbeginn einmal betätigt werden
