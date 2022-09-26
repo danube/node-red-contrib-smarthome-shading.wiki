@@ -1,5 +1,7 @@
 Control your shading and blinds with the help of this node. Connect window switches and push buttons. Configure automatic movement and security measures.
 
+<div align="center"><img src="https://user-images.githubusercontent.com/1183829/192353878-198183a4-81c2-4542-9a61-7c7c9b95c004.png" width="800"></div>
+
 # Getting started
 There are only a few parameters, which you can set to every node individually. Most parameters are collected in a parameter set called "shading configuration". You can create multiple such shading configuration sets and then assign various shading nodes.
 - [Learn here about the node parameters]((EN)-2.-node)
