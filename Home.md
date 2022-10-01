@@ -1,3 +1,4 @@
+<div align="center"><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-example.png" width="800"></div>
 # English
 My name is Thomas, I develop and maintain this smarthome node. Hello and welcome to this wiki. It is here to help you understand its configuration and behavior. Please use the sidebar to the right to navigate through the chapters.
 # Deutsch
