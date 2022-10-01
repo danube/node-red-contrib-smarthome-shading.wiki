@@ -12,6 +12,9 @@ This is the name, with which you identify your set of parameters. If you plan to
             
 ## Pushbutton
 A connected pushbutton must send a message, where `msg.payload` is `true`, when the pushbutton is pressed and `false`, when the pushbutton is released. `msg.topic` can be configured below. If you have no pushbutton, you can ignore this section.
+
+Learn more about operating with pushbuttons in chapter [1.1. Operating with pushbuttons]((EN)-1.1.-Operating-with-pushbuttons).
+
 | Option | Description | Default |
 |-|-|-|
 | Topic: Move up | `msg.topic` of the message, when the down button is pressed or released. | if left blank: "buttonup". |

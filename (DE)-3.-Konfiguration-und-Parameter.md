@@ -11,7 +11,9 @@ Das ist der Name, mit dem Du kein Konfigurations-Set identifizierst. Wenn Du mit
 | Topic: Istposition | Wähle zwischen `Disabled` und `string` aus dem Typenselektor. Wenn `string` gewählt ist, fülle aus, was als `msg.topic` erwartet wird, wenn eine Istposition im `msg.payload` vom verbundenen Antrieb eingeht. Der Wert selbst muss zwischen `0` (für komplett offen/oben) und `100` (für komplett geschlossen/unten) liegen. | Deaktiviert |
             
 ## Taster
-Ein verbundener Drucktaster muss eine Nachricht senden, deren `msg.payload` den Wert `true` bei gedrücktem bzw. `false` bei losgelassenem Tastendruck enthält. `msg.topic` kann konfiguriert werden. Wenn Du keinen Taster hast, kannst Du diesen Bereich ignorieren.
+Ein verbundener Taster muss eine Nachricht senden, deren `msg.payload` den Wert `true` bei gedrücktem bzw. `false` bei losgelassenem Tastendruck enthält. `msg.topic` kann konfiguriert werden. Wenn Du keinen Taster hast, kannst Du diesen Bereich ignorieren.
+
+Mehr zur Bedienung über Taster erfährst Du im Kapitel [1.1. Bedienung mit Taster]((DE)-1.1.-Bedienung-mit-Taster).
 | Parameter | Beschreibung | Standart-Wert |
 |-|-|-|
 | Topic: Fahre hoch | `msg.topic` der Nachricht, wenn der Taster zum Hochfahren betätigt wird. | Wenn leer: "buttonup" |
