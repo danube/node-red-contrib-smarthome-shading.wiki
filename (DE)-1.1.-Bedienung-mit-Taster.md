@@ -1,1 +1,0 @@
-TODO Bedienung mit Tastern

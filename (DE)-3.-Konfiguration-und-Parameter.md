@@ -13,7 +13,7 @@ Das ist der Name, mit dem Du kein Konfigurations-Set identifizierst. Wenn Du mit
 ## Taster
 Ein verbundener Taster muss eine Nachricht senden, deren `msg.payload` den Wert `true` bei gedrücktem bzw. `false` bei losgelassenem Tastendruck enthält. `msg.topic` kann konfiguriert werden. Wenn Du keinen Taster hast, kannst Du diesen Bereich ignorieren.
 
-Mehr zur Bedienung über Taster erfährst Du im Kapitel [1.1. Bedienung mit Taster]((DE)-1.1.-Bedienung-mit-Taster).
+Mehr zur Bedienung über Taster erfährst Du im Kapitel [1.1. Bedienung mit Tastern]((DE)-1.1.-Bedienung-mit-Tastern).
 | Parameter | Beschreibung | Standart-Wert |
 |-|-|-|
 | Topic: Fahre hoch | `msg.topic` der Nachricht, wenn der Taster zum Hochfahren betätigt wird. | Wenn leer: "buttonup" |
