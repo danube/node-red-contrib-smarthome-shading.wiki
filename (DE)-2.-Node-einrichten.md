@@ -1,6 +1,6 @@
 Wenn Du auf den Node doppelklickst, öffnet sich der Dialog für die Einstellungen. Hier kannst Du nicht besonders viel einstellen. Die meiste Power besitzt die Konfiguration. Eine genauere Beschreibung findest Du unten.
 
-<div align="center"><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-main-de.png" style="border-style:solid"></div>
+<div align="center"><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-main-de.png"></kbd></div>
 
 ## Parameter
 

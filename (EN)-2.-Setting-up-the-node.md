@@ -1,3 +1,7 @@
+If you double click the node, the settings dialog will open. There's not a lot you can adjust here. Most powerful is the configuration. Find details below.
+
+<div align="center"><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-main-en.png"></kbd></div>
+
 ## Parameters
 
 ### Name
