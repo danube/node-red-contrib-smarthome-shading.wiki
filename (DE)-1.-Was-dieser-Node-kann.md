@@ -17,18 +17,21 @@ Es gibt nur wenige Parameter, die Du dem Node selbst vergeben kannst.
 Die meisten Parameter sind in den sogenannten "shading configuration" Parameter zusammengefasst.
 <div align="center"><kbd><a href="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-set-de.png"><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-set-de.png" height="1000"></a></kbd></div>
 Du kannst mehrere solcher Parameter-Sets erstellen und diese dann unterschiedlichen Nodes zuweisen.
+
 - [Erfahre mehr über die Node Parameter]((DE)-2.-node)
 - [Erfahre mehr über die shading configuration Parameter]((DE)-3.-Konfiguration)
 
 # Warnungs- und Fehlercodes
 Warnungen und Fehler werden sowohl an das Node-RED Logbuch als auch die Debugging Konsole gesendet. Es ist also eine gute Idee, immer eines davon im Auge zu behalten. Falls ein Ereignis eintritt, wird ein kurzer Text mit einer vorangestellten Identifikationsziffer ausgegeben. Diese startet entweder mit einem "W" für Warnungen oder "E" für Fehler (Error). Beispiel: "E007: Ungültiger James Bond erkant, ersetzen!".
+
 - [Hier findest Du eine Liste aller unterstützten Codes.]((DE)-4.-Warnungen-und-Fehler.md)
 
 # Fragen oder Wünsche
 Bitte kontaktiere mich, wenn Du irgendwelche Fragen hast. Lass mich wissen, wenn etwas unklar ist oder Du der Meinung bist, einen Bug oder einen Tippfehler gefunden zu haben. Ich freue mich über jede Gelegenheit, meine Lösungen zu verbessern, da ich die auch selbst verwende.
+
 - [Erstelle einen Issue auf GitHub](https://rebrand.ly/wasfiit)
 - [schreibe mit mir auf Discord](https://rebrand.ly/cb4glqq)
 
 // TODO
-BMAC Bild
-Jeder Sensor sollte vor Produktivitätsbeginn einmal betätigt werden
+- BMAC Bild
+- Jeder Sensor sollte vor Produktivitätsbeginn einmal betätigt werden
