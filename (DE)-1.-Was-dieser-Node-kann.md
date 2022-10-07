@@ -2,7 +2,7 @@ Steuere Deine Beschattung mit diesem Node. Verbinde Fensterschalter und Taster. 
 <div align="center"><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-example.png" width="600"></kbd></div>
 
 # Was geht
-Derzeit werden Aktoren unterstützt, die ein Hoch- und Runterfahren erlauben. Darunter fallen einfache Beschattungssysteme, wie zum Beispiel Rollläden.
+Derzeit werden Aktoren unterstützt, die ein einfaches Hoch- und Runterfahren erlauben. Darunter fallen einfache Beschattungssysteme, wie zum Beispiel Rollläden.
 <div align="center"><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/photo-rollershutter.jpg" width="400"></kbd></div>
 Diese Systeme lassen sich durch Signale wie hoch/runter/stopp sowie einer Zielposition komfortabel ansteuern.
 
@@ -33,5 +33,4 @@ Bitte kontaktiere mich, wenn Du irgendwelche Fragen hast. Lass mich wissen, wenn
 - [schreibe mit mir auf Discord](https://rebrand.ly/cb4glqq)
 
 // TODO
-- BMAC Bild
-- Jeder Sensor sollte vor Produktivitätsbeginn einmal betätigt werden
+- Hinweis: Jeder Sensor sollte vor Produktivitätsbeginn einmal betätigt werden
