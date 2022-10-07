@@ -1,4 +1,4 @@
-Mit der Verwendung von Tastern kannst Du Deine Beschattung bequem steuern. Folgende Funktionen stehen Dir zur Verfügung.
+Mit der Verwendung von Tastern kannst Du Deine Beschattung bequem steuern. Schau Dir im Kapitel [3. Konfiguration und Parameter]((DE)-3.-Konfiguration-und-Parameter#taster) die Konfigurationsmölichkeiten an. Folgende Funktionen stehen Dir zur Verfügung.
 
 # Einfache kurze Betätigung ...
 ## ... nach oben
