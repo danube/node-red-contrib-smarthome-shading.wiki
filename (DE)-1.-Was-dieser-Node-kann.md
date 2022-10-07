@@ -1,6 +1,15 @@
 Steuere Deine Beschattung mit diesem Node. Verbinde Fensterschalter und Taster. Konfiguriere automatische Bewegungen und Sicherheitsmaßnahmen.
 
-<div align="center"><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-example.png" width="800"></div>
+<div align="center"><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-example.png" width="800"></kbd></div>
+
+# Was geht und was nicht
+Derzeit werden Aktoren unterstützt, die ein Hoch- und Runterfahren erlauben. Darunter fallen einfache Beschattungssysteme wie zum Beispiel Rollläden.
+<div align="center"><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/photo-rollershutter.jpg" width="800"></kbd></div>
+Diese Systeme lassen sich durch Signale wie hoch/runter/stop sowie einer Zielposition komfortabel ansteuern.
+
+Noch nicht unterstützt werden derzeit andere Systeme wie Raffstore.
+<div align="center"><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/photo-venetianblind.jpg" width="800"></kbd></div>
+Damit sind Systeme gemeint, die zusätzlich ein Steuersignal benötigen. Im Fall von Raffstore ist dies ein Sollwert für den Blattwinkel. Der Node kann natürlich für alle Systeme angewandt werden. Im Fall eines Raffstores muss dann allerdings die Sollpowition des Blattwinkels extern umgesetzt werden. Es ist geplant, dass diese Systeme ab der Version 2.0 ebenfalls unterstützt werden.
 
 # Los geht's
 Es gibt nur wenige Parameter, die Du dem Node selbst vergeben kannst. Die meisten Parameter sind in den sogenannten "shading configuration" Parameter zusammengefasst. Du kannst mehrere solcher Parameter-Sets erstellen und diese dann unterschiedlichen Nodes zuweisen.
