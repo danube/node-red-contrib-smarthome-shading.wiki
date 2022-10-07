@@ -1,4 +1,4 @@
-With the use of buttons you can conveniently control your shading. [See the configuration manual for configuration.]((EN)-3.-Configuration-and-parameters#pushbutton) The following functions are available.
+With the use of buttons you can conveniently control your shading. [See chapter "3. Configuration and parameters" for configuration.]((EN)-3.-Configuration-and-parameters#pushbutton) The following functions are available.
 
 # Single short operation ...
 ## ... upwards
