@@ -26,11 +26,5 @@ Warnungen und Fehler werden sowohl an das Node-RED Logbuch als auch die Debuggin
 
 - [Hier findest Du eine Liste aller unterstützten Codes.]((DE)-4.-Warnungen-und-Fehler.md)
 
-# Fragen oder Wünsche
-Bitte kontaktiere mich, wenn Du irgendwelche Fragen hast. Lass mich wissen, wenn etwas unklar ist oder Du der Meinung bist, einen Bug oder einen Tippfehler gefunden zu haben. Ich freue mich über jede Gelegenheit, meine Lösungen zu verbessern, da ich die auch selbst verwende.
-
-- [Erstelle einen Issue auf GitHub](https://rebrand.ly/wasfiit)
-- [schreibe mit mir auf Discord](https://rebrand.ly/cb4glqq)
-
 // TODO
 - Hinweis: Jeder Sensor sollte vor Produktivitätsbeginn einmal betätigt werden
