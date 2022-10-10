@@ -13,7 +13,7 @@ Im Fall von Raffstore ist dies ein Sollwert für den Blattwinkel. Der Node kann 
 
 # Parameter
 Es gibt nur wenige Parameter, die Du dem Node selbst vergeben kannst.
-<div align="center"><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-main-de.png"></kbd></div>
+<div align="center"><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-main-de.png" height="180"></kbd></div>
 Die meisten Parameter sind in den sogenannten "shading configuration" Parameter zusammengefasst.
 <div align="center"><kbd><a href="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-set-de.png"><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-set-de.png" height="1000"></a></kbd></div>
 Du kannst mehrere solcher Parameter-Sets erstellen und diese dann unterschiedlichen Nodes zuweisen.
