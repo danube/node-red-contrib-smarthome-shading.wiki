@@ -1,7 +1,7 @@
 Wenn der Node veröffentlicht wurde, wird unterhalb einen Status angezeigt. Dieser setzt sich zusammen aus einem Icon und einem Text.
 <div align="center"><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-status.png"></kbd></div>
 
-# Icon
+# Symbol
 | Symbol | Bedeutung |
 |-|-|
 | ![grey dot](https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/icon-greydot.png) | Die Automatik-Funktion ist in den Einstellungen nicht gewählt. |
@@ -9,7 +9,7 @@ Wenn der Node veröffentlicht wurde, wird unterhalb einen Status angezeigt. Dies
 | ![green dot](https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/icon-greendot.png) | Die Automatik-Funktion ist in den Einstellungen gewählt und der Node arbeitet im Automatikmodus. Das bedeutet, dass ein automatisches Verfahren je nach gewählten Einstellungen jederzeit möglich ist. |
 
 # Text
-| Angezeigt wird | Bedeutung |
+| Text | Bedeutung |
 |-|-|
 | Auto off | Wird nur gemeinsam mit ![grey dot](https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/icon-greydot.png) angezeigt, also wenn die Automatik-Fuktion in den Einstellungen nicht gewählt wurde. |
 | 🌜/🌞 hh:mm | Wird nur gemeinsam mit ![red ring](https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/icon-redring.png) oder ![green dot](https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/icon-greendot.png) angezeigt, also wenn die Automatik-Funktion in den Einstellungen gewählt wurde. 🌜 bedeutet, dass der Sonnenuntergang bevorsteht, 🌞 steht hingegen für einen bevorstehenden Sonnenaufgang. Hinten angestellt wird die Uhrzeit des jeweiligen Ereignisses dargestellt. |
