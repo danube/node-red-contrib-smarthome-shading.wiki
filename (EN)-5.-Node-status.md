@@ -1,16 +1,16 @@
-Wenn der Node veröffentlicht wurde, wird unterhalb einen Status angezeigt. Dieser setzt sich zusammen aus einem Icon und einem Text.
+Once the node has been published, a status will be shown directly underneath. This status combines an icon and text.
 <div align="center"><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-status.png"></kbd></div>
 
 # Icon
-| Symbol | Bedeutung |
+| Icon | Description |
 |-|-|
-| ![grey dot](https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/icon-greydot.png) | Die Automatik-Funktion ist in den Einstellungen nicht gewählt. |
-| ![red ring](https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/icon-redring.png) | Die Automatik-Funktion ist in den Einstellungen gewählt, der Automatikmodus ist allerdings inaktiv. Bedingungen, die den Automatikmodus reaktivieren, können in den Einstellungen gewählt werden (siehe "[Reaktiviere Automatik Ereignisse]((DE)-3.-Konfiguration-und-Parameter#reaktiviere-automatik-ereignisse)").
-| ![green dot](https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/icon-greendot.png) | Die Automatik-Funktion ist in den Einstellungen gewählt und der Node arbeitet im Automatikmodus. Das bedeutet, dass ein automatisches Verfahren je nach gewählten Einstellungen jederzeit möglich ist. |
+| ![grey dot](https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/icon-greydot.png) | Automatic function is unchecked in the node settings. |
+| ![red ring](https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/icon-redring.png) | Automatic function is checked in the node settings, but the automatic mode itself is inactive. Conditions that reactivate the automatic mode can be selected in the settings (see "[Re-enable automatic conditions]((EN)-3.-Configuration-and-parameters#re-enable-automatic-conditions)").|
+| ![green dot](https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/icon-greendot.png) | Automatic function is checked in the node settings and the node operates in automatic mode. That means that an automatic movement can happen at any time. |
 
 # Text
-| Angezeigt wird | Bedeutung |
+| Text | Description |
 |-|-|
-| Auto off | Wird nur gemeinsam mit GREY DOT angezeigt, also wenn die Automatik-Fuktion in den Einstellungen nicht gewählt wurde. |
-| 🌜/🌞 hh:mm | Wird nur gemeinsam mit RED RING oder GREEN DOT angezeigt, also wenn die Automatik-Funktion in den Einstellungen gewählt wurde. 🌜 bedeutet, dass der Sonnenuntergang bevorsteht, 🌞 steht hingegen für einen bevorstehenden Sonnenaufgang. Hinten angestellt wird die Uhrzeit des jeweiligen Ereignisses dargestellt. |
-| Drive at n% | Hiermit wird dargestellt, in welcher Position sich der Antrieb befindet. Dies wird nur angezeigt, wenn die Einstellung "Istposition Höhe" aktiviert ist und ein Istwert der Beschattung empfangen wurde. |
+| Auto off | Will only be shown together with ![grey dot](https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/icon-greydot.png), that is, when the automatic function is unchecked in the node settings. |
+| 🌜/🌞 hh:mm | Will only be shown together with ![red ring](https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/icon-redring.png) or ![green dot](https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/icon-greendot.png), that is, if the automatic function is checked in the node settings. 🌜 means that the sunset is imminent, sun on the other hand stands for an imminent sunrise. The time of the respective event is being shown at the end.
+| Drive at n% | This shows in which position the drive is. It is only displayed if the "Height feedback" option is enabled and an actual value of the shading has been received. |
