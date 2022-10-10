@@ -13,7 +13,7 @@ In the case of venetian blinds, these require a signal to move the blade angle. 
 
 # Parameters
 There are only a few parameters, which you can set to every node individually.
-<div align="center"><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-main-en.png"></kbd></div>
+<div align="center"><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-main-en.png" width="180"></kbd></div>
 Most parameters are collected in a parameter set called "shading configuration".
 <div align="center"><kbd><a href="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-set-en.png"><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-set-en.png" height="1000"></a></kbd></div>
 You can create multiple such shading configuration sets and then assign various shading nodes.
