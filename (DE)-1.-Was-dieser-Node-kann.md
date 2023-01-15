@@ -5,8 +5,6 @@ Rollladen | Raffstroe
 -|-
 ![](https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/photo-rollershutter.jpg) | ![](https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/photo-venetianblind.jpg)
 
-Im Fall eines Raffstores muss zusätzlich... // TODO
-
 # Parameter
 Es gibt nur wenige Parameter, die Du dem Node selbst vergeben kannst.
 <div align="center"><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-main-de.png" height="180"></kbd></div>

@@ -1,15 +1,9 @@
 Control your shading and blinds with the help of this node. Connect window switches and push buttons. Configure automatic movement and security measures.
 <div align="center"><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-example.png" width="600"></kbd></div>
 
-# What woks
-The node supports actors, which allow simple rising and lowering. Such systems are roller shutter or similar.
-<div align="center"><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/photo-rollershutter.jpg" width="400"></kbd></div>
-These systems can be easily controlled with rising/lowering/stop sgnals or a destination setpoint.
-
-# What doesn't work
-Not yet supported are other systems like venetian blinds, which require an additional control signal.
-<div align="center"><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/photo-venetianblind.jpg" width="400"></kbd></div>
-In the case of venetian blinds, these require a signal to move the blade angle. Of course, you may use the node also for schalike systems. In such a case, you need to externally care about these additional signals. It is planned that with version 2.0 such systems are supported.
+Roller shutter | Blind
+-|-
+![](https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/photo-rollershutter.jpg)|![](https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/photo-venetianblind.jpg)
 
 # Parameters
 There are only a few parameters, which you can set to every node individually.
