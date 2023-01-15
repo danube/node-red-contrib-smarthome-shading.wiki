@@ -1,5 +1,5 @@
 Steuere Deine Beschattung mit diesem Node. Verbinde Fensterschalter und Taster. Konfiguriere automatische Bewegungen und Sicherheitsmaßnahmen.
-<div align="center"><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-example.png" width="600"></kbd></div>
+<div><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-example.png" width="600"></kbd></div>
 
 # Beispiele von steuerbaren Systemen
 ## Rollladen
@@ -9,9 +9,9 @@ Steuere Deine Beschattung mit diesem Node. Verbinde Fensterschalter und Taster. 
 
 # Parameter
 Es gibt nur wenige Parameter, die Du dem Node selbst vergeben kannst.
-<div align="center"><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-main-de.png" height="180"></kbd></div>
+<div><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-main-de.png" height="180"></kbd></div>
 Die meisten Parameter sind in den sogenannten "shading configuration" Parameter zusammengefasst.
-<div align="center"><kbd><a href="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-set-de.png"><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-set-de.png" height="1000"></a></kbd></div>
+<div><kbd><a href="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-set-de.png"><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-set-de.png" height="1000"></a></kbd></div>
 Du kannst mehrere solcher Parameter-Sets erstellen und diese dann unterschiedlichen Nodes zuweisen.
 
 - [Erfahre mehr über die Node Parameter]((DE)-2.-node)

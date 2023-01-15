@@ -1,5 +1,5 @@
 Control your shading and blinds with the help of this node. Connect window switches and push buttons. Configure automatic movement and security measures.
-<div align="center"><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-example.png" width="600"></kbd></div>
+<div><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-example.png" width="600"></kbd></div>
 
 # Examples of controllable systems
 ## Roller shutter
@@ -9,9 +9,9 @@ Control your shading and blinds with the help of this node. Connect window switc
 
 # Parameters
 There are only a few parameters, which you can set to every node individually.
-<div align="center"><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-main-en.png" height="180"></kbd></div>
+<div><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-main-en.png" height="180"></kbd></div>
 Most parameters are collected in a parameter set called "shading configuration".
-<div align="center"><kbd><a href="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-set-en.png"><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-set-en.png" height="1000"></a></kbd></div>
+<div><kbd><a href="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-set-en.png"><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-set-en.png" height="1000"></a></kbd></div>
 You can create multiple such shading configuration sets and then assign various shading nodes.
 
 - [Learn here about the node parameters]((EN)-2.-node)
