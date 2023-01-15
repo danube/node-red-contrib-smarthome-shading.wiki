@@ -3,9 +3,9 @@ Steuere Deine Beschattung mit diesem Node. Verbinde Fensterschalter und Taster. 
 
 # Beispiele von steuerbaren Systemen
 ## Rollladen
-![](https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/photo-rollershutter.jpg)
+<kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/photo-rollershutter.jpg" width="400"></kbd>
 ## Raffstroe
-![](https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/photo-venetianblind.jpg)
+<kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/photo-venetianblind.jpg" width="400"></kbd>
 
 # Parameter
 Es gibt nur wenige Parameter, die Du dem Node selbst vergeben kannst.

@@ -3,9 +3,9 @@ Control your shading and blinds with the help of this node. Connect window switc
 
 # Examples of controllable systems
 ## Roller shutter
-![](https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/photo-rollershutter.jpg)
+<kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/photo-rollershutter.jpg" width="400"></kbd>
 ## Blind
-![](https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/photo-venetianblind.jpg)
+<kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/photo-venetianblind.jpg" width="400"></kbd>
 
 # Parameters
 There are only a few parameters, which you can set to every node individually.
