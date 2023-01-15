@@ -3,7 +3,7 @@ Steuere Deine Beschattung mit diesem Node. Verbinde Fensterschalter und Taster. 
 
 
 <table style="border: 0px"><tr>
-    <td><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/photo-rollershutter.jpg" width="400"></kbd></td>
+    <td style="border: 0px"><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/photo-rollershutter.jpg" width="400"></kbd></td>
     <td><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/photo-venetianblind.jpg" width="400"></kbd></td>
 </tr></table>
 
