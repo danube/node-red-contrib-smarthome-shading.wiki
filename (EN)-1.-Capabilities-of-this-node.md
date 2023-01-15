@@ -1,9 +1,11 @@
 Control your shading and blinds with the help of this node. Connect window switches and push buttons. Configure automatic movement and security measures.
 <div align="center"><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-example.png" width="600"></kbd></div>
 
-Roller shutter | Blind
--|-
-![](https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/photo-rollershutter.jpg)|![](https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/photo-venetianblind.jpg)
+# Examples of controllable systems
+## Roller shutter
+![](https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/photo-rollershutter.jpg)
+## Blind
+![](https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/photo-venetianblind.jpg)
 
 # Parameters
 There are only a few parameters, which you can set to every node individually.
