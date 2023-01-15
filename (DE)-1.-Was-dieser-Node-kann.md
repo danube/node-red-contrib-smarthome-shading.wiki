@@ -3,17 +3,9 @@ Steuere Deine Beschattung mit diesem Node. Verbinde Fensterschalter und Taster. 
 
 Rollladen | Raffstroe
 -|-
-![Bild eines Rollladens](https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/photo-rollershutter.jpg) | ![Bild eines Raffstores](https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/photo-venetianblind.jpg)
+![](https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/photo-rollershutter.jpg) | ![](https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/photo-venetianblind.jpg)
 
-# Was geht
-Derzeit werden Aktoren unterstützt, die ein einfaches Hoch- und Runterfahren erlauben. Darunter fallen einfache Beschattungssysteme, wie zum Beispiel Rollläden.
-<div align="center"><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/photo-rollershutter.jpg" width="400"></kbd></div>
-Diese Systeme lassen sich durch Signale wie hoch/runter/stopp sowie einer Zielposition komfortabel ansteuern.
-
-# Was nicht geht
-Noch nicht unterstützt werden derzeit andere Systeme wie Raffstore. Damit sind Systeme gemeint, die zusätzlich ein Steuersignal benötigen.
-<div align="center"><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/photo-venetianblind.jpg" width="400"></kbd></div>
-Im Fall von Raffstore ist dies ein Sollwert für den Blattwinkel. Der Node kann natürlich für alle Systeme angewandt werden. Im Fall eines Raffstores muss dann allerdings die Sollposition des Blattwinkels extern umgesetzt werden. Es ist geplant, dass diese Systeme ab der Version 2.0 ebenfalls unterstützt werden.
+Im Fall eines Raffstores muss zusätzlich... // TODO
 
 # Parameter
 Es gibt nur wenige Parameter, die Du dem Node selbst vergeben kannst.
