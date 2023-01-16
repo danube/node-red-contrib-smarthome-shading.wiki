@@ -2,9 +2,7 @@ Control your shading and blinds with the help of this node. Connect window switc
 <div><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-example.png" width="600"></kbd></div>
 
 # Examples of controllable systems
-## Roller shutter
 <kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/photo-rollershutter.jpg" width="400"></kbd>
-## Blind
 <kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/photo-venetianblind.jpg" width="400"></kbd>
 
 # Parameters
@@ -21,3 +19,6 @@ You can create multiple such shading configuration sets and then assign various 
 Warnings and errors will be sent both to the integrated Node-RED debugger and the terminal, so it may be a good idea to have focus to at least one of them. If a warning or an error happens, it will be sent to there with a leading identifier. This starts either with "W" for warnings or "E" for errors. Example: "E007: Invalid James Bond detected, replace!".
 
 - [Here's the list of codes supported by this node.]((EN)-4.-Warnings-and-errors)
+
+# Caution
+Please test the function of each sensor at least once before launching automatic mode. This may help you saving time searching for problems.

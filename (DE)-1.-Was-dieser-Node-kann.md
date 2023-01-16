@@ -4,6 +4,7 @@ Steuere Deine Beschattung mit diesem Node. Verbinde Fensterschalter und Taster. 
 # Beispiele von steuerbaren Systemen
 ## Rollladen
 <kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/photo-rollershutter.jpg" width="400"></kbd>
+
 ## Raffstroe
 <kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/photo-venetianblind.jpg" width="400"></kbd>
 
@@ -22,5 +23,5 @@ Warnungen und Fehler werden sowohl an das Node-RED Logbuch als auch die Debuggin
 
 - [Hier findest Du eine Liste aller unterstützten Codes.]((DE)-4.-Warnungen-und-Fehler.md)
 
-// TODO
-- Hinweis: Jeder Sensor sollte vor Produktivitätsbeginn einmal betätigt werden
+# Achtung
+Bitte teste und betätige jeden Sensor zumindest einmal, bevor Du in den Automatikbetrieb übergehst. Dadurch ersparst Du Dir ggf. viel Ärger mit Fehlersuche.

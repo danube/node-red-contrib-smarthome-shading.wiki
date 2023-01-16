@@ -9,7 +9,7 @@ Das ist der Name, mit dem Du kein Konfigurations-Set identifizierst. Wenn Du mit
 |-|-|-|
 | Schatten-Position | <p>Dieser Wert gibt die Position zwischen komplett offen (0%) und komplett geschlossen (100%) an. Üblicherweise ist das die Position, an dem das Rollo nur so weit geschlossen ist, dass die Schlitze noch offen sind. Diese Position bietet einen Sonnenschutz und gewährleistet die Durchlüftung. | 80 |
 | Topic: Istposition | Wähle zwischen `Disabled` und `string` aus dem Typenselektor. Wenn `string` gewählt ist, fülle aus, was als `msg.topic` erwartet wird, wenn eine Istposition im `msg.payload` vom verbundenen Antrieb eingeht. Der Wert selbst muss zwischen `0` (für komplett offen/oben) und `100` (für komplett geschlossen/unten) liegen. | Deaktiviert |
-            
+
 ## Taster
 Ein verbundener Taster muss eine Nachricht senden, deren `msg.payload` den Wert `true` bei gedrücktem bzw. `false` bei losgelassenem Tastendruck enthält. `msg.topic` kann konfiguriert werden. Wenn Du keinen Taster hast, kannst Du diesen Bereich ignorieren.
 
@@ -61,7 +61,7 @@ Wenn Du einen Fensterschalter hast, kannst Du hier angeben, wie die Nachricht di
 | Kippsensor | Aktiviere diese Option, wenn Dein Fenster zusätzlich mit einem Kippsensor ausgestattet ist. | Deaktiviert |
 | Payload: Gekippt | `msg.payload` einer Nachricht des Fensterschalters, wenn das Fenster gekippt wird. | number, "2" |
 | Bewahre Schatten-Position | Wenn diese Option nicht gewählt ist und der Node einen Befehl zum Schließen erhält, fährt der Antrieb ganz zu. Szenario 1: Wenn diese Option gewählt ist und das Fenster nicht geschlossen ist, fährt der Antrieb statt in die Geschlossen- nur in die Schatten-Position. Wird später das Fenster geschlossen, fährt auch der Antrieb in die Geschlossen-Position. Szenario 2: Wenn die Option gewählt, das Fenster geschlossen und der Antrieb in der Geschlossen-Position ist, wird dieser in die Schatten-Position fahren, wenn das Fenster gekippt oder geöffnet wird. Durch das Schließen des Fensters fährt auch der Antrieb wieder in die Geschlossen-Position. | Deaktiviert |
-        
+
 ## Sicherheit
 Diese Parameter sind wichtig, um Unfälle zu vermeiden und zu verhindern, dass Dich die Beschattung ungewollt aus dem Haus aussperrt.
 | Parameter | Beschreibung | Standart-Wert |
@@ -69,7 +69,7 @@ Diese Parameter sind wichtig, um Unfälle zu vermeiden und zu verhindern, dass D
 | Abwärtsfahrt erlaubt wenn gekippt | Die Beschattung darf selbst dann abwärts fahren, wenn das Fenster gekippt ist. | Deaktiviert |
 | Abwärtsfahrt erlaubt wenn geöffnet | Die Beschattung darf selbst dann abwärts fahren, wenn das Fenster geöffnet ist. | Deaktiviert |
 | Ignoriere Fensterposition wenn msg.commandforce = true | Mit den Positionsbefehlen kannst Du den Antrieb in eine der definierten Positionen fahren lassen. Wenn Du einen Fensterschalter konfiguriert hast kann es sein, dass die Abwärtsfahrt nicht erlaubt ist, wenn das Fenster offen oder gekippt ist. Diese Blockade kannst Du mit dem Aktivieren dieser Option umgehen. Während `msg.topic` dann (wie oben beschrieben) die Zielposition des Antriebs angibt, setze das `msg.commandforce` der Nachricht auf `true` innerhalb der selben Nachricht. | Deaktiviert |
-           
+
 ## Ereignisse
 ### Reaktiviere Automatik Ereignisse
 Wenn Du manuell den Antrieb verfährst (entweder mit den Tastern oder einem Positionsbefehl), wird der Automatikmodus deaktiviert. Das Node Symbol wird sich ändern und `payload.context.autoLocked` im Status-Ausgang wird `true`. Mit den unten stehenden Optionen kannst Du angeben, wann der Automatikmodus wieder aktiviert werden kann.

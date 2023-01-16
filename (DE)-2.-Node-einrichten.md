@@ -8,8 +8,7 @@ Wenn Du auf den Node doppelklickst, öffnet sich der Dialog für die Einstellung
 Falls das Feld leer gelassen wird, wird am Board "Shading" angezeigt. Andernfalls steht dort das, was Du hier eingibst.
 
 ### Konfiguration
-Verwende das Dropdown Feld, um entweder ein bestehendes Konfigurationsset zu verwenden oder ein neues zu erstellen.
-- [Erfahre mehr über die shading configuration Parameter]((DE)-3.-Konfiguration)
+Verwende das Dropdown Feld, um entweder ein bestehendes Konfigurationsset zu verwenden oder ein neues zu erstellen. [Erfahre mehr über die shading configuration Parameter]((DE)-3.-Konfiguration).
 
 ### Debugging
-Falls dies aktiviert ist, werden zusätzliche Meldungen im Node-RED Logbuch sowie in der Debugging Konsole angezeigt.
+Falls dies aktiviert ist, werden zusätzliche Meldungen im Node-RED Logbuch sowie in der Debugging Konsole angezeigt. Erfahre [hier mehr über das Logging in Node-RED](https://nodered.org/docs/user-guide/runtime/logging).
