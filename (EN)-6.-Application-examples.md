@@ -2,8 +2,8 @@ If you have the node installed, you can use the build-in import wizard by Node-R
 
 Learn more about [importing examples here](https://nodered.org/docs/user-guide/editor/workspace/import-export).
 
-<div><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-example-1.png"></kbd></div>
 A real life example
+<div><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-example-1.png"></kbd></div>
 
+A fully wired simulation (included as example)
 <div><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-example-2.png"></kbd></div>
-A fully wired simulation
