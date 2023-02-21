@@ -18,15 +18,15 @@ This is the name, with which you identify your set of parameters. If you plan to
 
 Use this function, if your drive delivers a height feedback message. You gain the following benefits:
 - Move from closed to shade to open and vice versa with a single click on your pushbuttons, depending on the actual drive position.
-- You have the possibility to monitor the drive runtime (see option 'Maximum runtime').
+- You have the possibility to monitor the drive runtime (see option 'Maximum runtime') to detect blockades.
 - If 'Window Switch' is enabled, you will find the option 'Preserve shade position' there.
 - If 'Window Switch' is enabled, you find some more options under 'Security'.
 - The node status shows the actual drive position in %.
 
 | Option | Description | Default |
 |-|-|-|
-| Enable | Set this option, if your drive provides a position feedback signal. With the options below, you can configure the expected message. | Disabled |
-| Topic | `msg.topic` of the message containing the position feedback. | If left blank: 'heightfeedback'. |
+| Enable | Set this option, if your drive provides a position feedback signal. | Disabled |
+| Topic | `msg.topic` of the message containing the position feedback as `msg.payload`. | If left blank: 'heightfeedback'. |
 | Maximum runtime | Set the maximum time the drive needs to go from open to close. | 60 (seconds) |
 
 ## Pushbutton
@@ -90,13 +90,13 @@ If you have a window switch installed, you can configure below the expected mess
 | Payload: Closed | Define the `msg.payload` of the message, when the window is closed. | number, "3" |
 | Tilted sensor | Check this option, if your window is equipped with a tilt sensor. | Disabled |
 | Payload: Tilted | Define the `msg.payload` of the message, when the window is tilted. | number, "2" |
-| Preserve shade position | *This option is only available, if 'Height Feedback' is enabled.*<br>Enabling this option has two consequent effects.<br>**Effect 1:** When the window is not closed and you send the blind to close position, it will stop in shade position instead.<br>**Effect 2:** When the blind is closed and you open the window, the blind will automatically move into shade position. When you close the window again, the shade will move into close position again. | Disabled |
+| Preserve shade position | *This option is only available, if 'Height Feedback' is enabled.*<br>Enabling this option has two consequent effects.<br>**Effect 1:** When the window is not closed and you send the blind to close position, it will stop in shade position instead. If you then close the window, the blind will also close.<br>**Effect 2:** When the blind is closed and you open the window, the blind will automatically move into shade position. When you close the window again, the shade will move into close position again. | Disabled |
 
 ## Security
 <div><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-set-security-en.png"></kbd></div>
 
-This section is only available, if both the options "Height Feedback" and "Window Switch" are enabled.
-These parameters are essential to prevent accidents or lock you out of your house. Note, that the limitations set below to not affect operation via pushbuttons.
+*This section is only available, if both the options "Height Feedback" and "Window Switch" are enabled.*
+These parameters are essential to prevent accidents or lock you out of your house. Note, that the limitations set below do not affect operation via pushbuttons.
 
 | Option | Description | Default |
 |-|-|-|
