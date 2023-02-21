@@ -1,5 +1,5 @@
 Control your shading and blinds with the help of this node. Connect window switches and push buttons. Configure automatic movement and security measures.
-<div><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-example.png" width="600"></kbd></div>
+<div><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-example-1.png" width="600"></kbd></div>
 
 # Examples of controllable systems
 <kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/photo-rollershutter.jpg" width="400"></kbd>
