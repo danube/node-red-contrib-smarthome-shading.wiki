@@ -4,6 +4,8 @@ Learn more about [importing examples here](https://nodered.org/docs/user-guide/e
 
 # A real life example
 
+This uses the user interface buttons of [Node-RED Dashboard](https://flows.nodered.org/node/node-red-dashboard) for control and KNX signals via [KNX Ultimate](https://flows.nodered.org/node/node-red-contrib-knx-ultimate).
+
 <div><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-example-1.png"></kbd></div>
 
 # A fully wired simulation
