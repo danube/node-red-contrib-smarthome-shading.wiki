@@ -10,6 +10,6 @@ This uses the user interface buttons of [Node-RED Dashboard](https://flows.noder
 
 # A fully wired simulation
 
-This comes with the node installation and can be imported with the Node-RED import wizard.
+This comes with the node installation and can be imported with the Node-RED import wizard. The raw JSON file can be [downloaded here](https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/examples/Fully%20wired.json).
 
 <div><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-example-2.png"></kbd></div>
