@@ -2,15 +2,15 @@ This configuration node holds all parameters for your shading. You can create se
 
 # Parameters
 
-### Name
+## Name
 
-<div><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-set-name-en.png"></kbd></div>
+<div><kbd><img src="files/screenshot-node-config-set-name-en.png"></kbd></div>
 
 This is the name, with which you identify your set of parameters. If you plan to have more than one such configuration sets, it is recommended to give a specific name. You may use some values, so that you are able to identify specific parameters you set. If you habe only one single configuration node, you may leave this field empty. A default value "Shading configuration" will then be used.
 
 ## Blind
 
-<div><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-set-blind-en.png"></kbd></div>
+<div><kbd><img src="files/screenshot-node-config-set-blind-en.png"></kbd></div>
 
 | Option | Description | Default |
 |-|-|-|
@@ -18,9 +18,10 @@ This is the name, with which you identify your set of parameters. If you plan to
 
 ## Height Feedback
 
-<div><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-set-heightfeedback-en.png"></kbd></div>
+<div><kbd><img src="files/screenshot-node-config-set-heightfeedback-en.png"></kbd></div>
 
 Use this function, if your drive delivers a height feedback message. You gain the following benefits:
+
 - Move from closed to shade to open and vice versa with a single click on your pushbuttons, depending on the actual drive position.
 - You have the possibility to monitor the drive runtime (see option 'Maximum runtime') to detect blockades.
 - If 'Window Switch' is enabled, you will find the option 'Preserve shade position' there.
@@ -35,7 +36,7 @@ Use this function, if your drive delivers a height feedback message. You gain th
 
 ## Pushbutton
 
-<div><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-set-pushbutton-en.png"></kbd></div>
+<div><kbd><img src="files/screenshot-node-config-set-pushbutton-en.png"></kbd></div>
 
 A connected pushbutton must send a message, where `msg.payload` is `true`, when the pushbutton is pressed and `false`, when the pushbutton is released. `msg.topic` can be configured below. If you have no pushbutton, you can ignore this section.
 
@@ -49,7 +50,7 @@ Learn more about operating with pushbuttons in chapter [1.1. Operating with push
 
 ## Position commands
 
-<div><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-set-positioncommands-en.png"></kbd></div>
+<div><kbd><img src="files/screenshot-node-config-set-positioncommands-en.png"></kbd></div>
 
 Commands are supported to move the shade in one of three predefined positions: open, shade and close. `msg.payload` will be ignored, as long as `msg.topic` contains one of the following strings.
 
@@ -62,9 +63,10 @@ Commands are supported to move the shade in one of three predefined positions: o
 
 ## Output
 
-<div><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-set-outputs-en.png"></kbd></div>
+<div><kbd><img src="files/screenshot-node-config-set-outputs-en.png"></kbd></div>
 
 The node has several outputs. Three of them provide jog control signals: Open, close and stop. They are used for jogging the drive with the pushbuttons.
+
 - Long-pressing the open pushbutton will trigger the output "open".
 - Long-pressing the close pushbutton will trigger the output "close".
 - Releasing any of the buttons after a long-press will trigger the output "stop".
@@ -79,7 +81,7 @@ Define `msg.payload` for each of these outputs.
 
 ## Automatic
 
-<div><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-set-automatic-en.png"></kbd></div>
+<div><kbd><img src="files/screenshot-node-config-set-automatic-en.png"></kbd></div>
 
 Automating your shades may be wanted in several installations. Options below offer you several options to automate the shading behavior.
 
@@ -91,7 +93,7 @@ Automating your shades may be wanted in several installations. Options below off
 
 ## Window switch
 
-<div><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-set-windowswitch-en.png"></kbd></div>
+<div><kbd><img src="files/screenshot-node-config-set-windowswitch-en.png"></kbd></div>
 
 If you have a window switch installed, you can configure below the expected message. Additional security settings offer you a configuration, how the window position affects automatic movements.
 
@@ -107,7 +109,7 @@ If you have a window switch installed, you can configure below the expected mess
 
 ## Security
 
-<div><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-set-security-en.png"></kbd></div>
+<div><kbd><img src="files/screenshot-node-config-set-security-en.png"></kbd></div>
 
 *This section is only available, if both the options "Height Feedback" and "Window Switch" are enabled.*
 
@@ -121,7 +123,7 @@ These parameters are essential to prevent accidents or lock you out of your hous
 
 ## Events
 
-<div><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-set-events-en.png"></kbd></div>
+<div><kbd><img src="files/screenshot-node-config-set-events-en.png"></kbd></div>
 
 ### Re-enable automatic conditions
 

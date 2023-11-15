@@ -1,4 +1,5 @@
 # Warnings (Wxxx)
+
 | Code | Short title | Long description |
 |-|-|-|
 | W001 | Cannot restore sensor states | During operation, the node receives sensor states and stores them in the local memory. This local memory gets lost, if the node (or Node-RED) restarts. Then, the previous sensor states are unknown. To solve this, Node-RED has introduced the context store option "localfilesystem". With this ability, the store will be permanently written into a file on your system. On a restart, this file the will be loaded. [Learn here, how to enable the option](https://nodered.org/docs/user-guide/context#saving-context-data-to-the-file-system). |
@@ -10,12 +11,14 @@
 | W007 | Unknown actual position | You have configured, that the node expects a position feedback from the drive (node setting: "Height feedback topic"). No such position feedback has been received yet. Security settings do not disallow movement in any condition, so the drive will move. You will receive this message, until a valid position feedback message has been received or the node setting is changed to "Disabled". |
 | W008 | Unknown or invalid window State. Nothing will happen. | You have a window switch configured. To be able to operate the drive properly, the switch state must be present and valid. Until then, for security reason, the drive will only move up, but not down. You will receive this message, until a valid window switch position has been received or the setting "Window switch enable" is unchecked. |
 | W009 | Height runtime elapsed | You enabled the height feedback option in the configuration and defined a maximum runtime. A setpoint has been sent and the drive did not respond within this specific time with a new position feedback. Make sure the time configured is long enough, check your drive for blockage and make sure the position feedback is received properly. |
+
 # Errors (Exxx)
+
 | Code | Short title | Long description |
 |-|-|-|
-| E001 | invalid setposHeight type ('type') [caller] | Height setpoint must be of type `number`. For some reason, that's not the case (see `'type'` for the type received). Please consult the developer. |
-| E002 | negative setposHeight ('value') [caller] | Height setpoint must be bigger than zero. For some reason, that's not the case (see `'value'` for the value received). Please consult the developer. |
-| E003 | setposHeight above 100 ('value') [caller] | Height setpoint must be below 100. For some reason, that's not the case (see `'value'` for the value received). Please consult the developer. |
+| E001 | invalid setposHeight type ('type') `[caller]` | Height setpoint must be of type `number`. For some reason, that's not the case (see `'type'` for the type received). Please consult the developer. |
+| E002 | negative setposHeight ('value') `[caller]` | Height setpoint must be bigger than zero. For some reason, that's not the case (see `'value'` for the value received). Please consult the developer. |
+| E003 | setposHeight above 100 ('value') `[caller]` | Height setpoint must be below 100. For some reason, that's not the case (see `'value'` for the value received). Please consult the developer. |
 | E004 | Suntimes calculator broken | 3rd party library [suncalc](https://www.npmjs.com/package/suncalc) is loaded to calculate sun related values. This function did not provide valid values. Please consult the developer. |
 | E005 | Undefined hardlock type | Hardlock type is defined in the node configuration via dropdown and can be either "Disabled", "Flow" or "Global". This error appears, if the setting holds another value (which should not be possible). Please consult the developer. |
 | E006 | Cannot find valid sunrise or sunset times | 3rd party library [suncalc](https://www.npmjs.com/package/suncalc) is loaded to calculate sunrise and sunset times. This function did not provide valid values. Please consult the developer. |

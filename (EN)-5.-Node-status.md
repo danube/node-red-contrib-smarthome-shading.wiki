@@ -2,6 +2,7 @@ Once the node has been published, a status will be shown directly underneath. Th
 <div align="center"><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-status.png"></kbd></div>
 
 # Icon
+
 | Icon | Description |
 |-|-|
 | ![grey dot](https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/icon-greydot.png) | Automatic function is unchecked in the node settings. Learn [here]((EN)-3.-Configuration-and-parameters#automatic) how to enable.|
@@ -9,6 +10,7 @@ Once the node has been published, a status will be shown directly underneath. Th
 | ![green dot](https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/icon-greendot.png) | Automatic function is checked in the node settings and the node operates in automatic mode. That means that an automatic movement can happen at any time. |
 
 # Text
+
 | Text | Description |
 |-|-|
 | Auto off | Will only be shown together with ![grey dot](https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/icon-greydot.png), that is, when the automatic function is unchecked in the node settings. |

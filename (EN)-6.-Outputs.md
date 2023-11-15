@@ -1,10 +1,8 @@
 The Node is equipped with five outputs, which are described below.
 
-<div align="center"><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-outputs.png"></kbd></div>
-
+<div align="center"><kbd><img src="files/screenshot-node-outputs.png"></kbd></div>
 
 Die Ausgänge 1-3 sind für einen Tippbetrieb vorgesehen. Damit soll der Antrieb seine Fahrt beginnen, sobald entweder "Open" oder "Close" gesendet wurde. Die Fahrt soll durch ein Senden des Ausgangs "Stop" beendet werden.
-
 
 Outputs 1-3 are intended for jog mode. The drive has to start its movement as soon as either "Open" or "Close" has been sent. The movement will be terminated by sending the output "Stop".
 
@@ -40,7 +38,7 @@ A couple of variables are stored internally by the node. These can be forwarded 
 
 ## The `sunTimes` object
 
-This is the return value of `suncalc.getTimes(now, config.lat, config.lon)` (where `now = new Date()`). See https://www.npmjs.com/package/suncalc#reference for further details.
+This is the return value of `suncalc.getTimes(now, config.lat, config.lon)` (where `now = new Date()`). See <https://www.npmjs.com/package/suncalc#reference> for further details.
 
 ## The `reason` string
 

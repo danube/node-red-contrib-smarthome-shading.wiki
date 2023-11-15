@@ -6,10 +6,10 @@ Erfahre mehr über [das Importieren von Beispielen hier](https://nodered.org/docs
 
 Hier wird die Schnittstelle des [Node-RED Dashboards](https://flows.nodered.org/node/node-red-dashboard) als auch KNX Signale via [KNX Ultimate](https://flows.nodered.org/node/node-red-contrib-knx-ultimate) verwendet.
 
-<div><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-example-1.png"></kbd></div>
+<div><kbd><img src="files/screenshot-node-example-1.png"></kbd></div>
 
 # Eine vollverdrahtete Simulation
 
 Dieses Beispiel steht Dir als Beispiel zum Importieren zur Verfügung. Das RAW JSON kannst Du [hier runterladen](https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/examples/Fully%20wired.json).
 
-<div><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-example-2.png"></kbd></div>
+<div><kbd><img src="files/screenshot-node-example-2.png"></kbd></div>

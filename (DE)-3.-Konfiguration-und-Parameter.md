@@ -2,15 +2,15 @@ Die Konfiguration enthält alle Parameter für Deine Beschattung. Du kannst vers
 
 # Parameter
 
-### Name
+## Name
 
-<div><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-set-name-de.png"></kbd></div>
+<div><kbd><img src="files/screenshot-node-config-set-name-de.png"></kbd></div>
 
 Das ist der Name, mit dem Du kein Konfigurations-Set identifizierst. Wenn Du mit mehreren solcher Sets planst empfiehlt sich, dem einen aussagekräftigen Namen zu geben. Verwende beispielsweise konkrete Werte im Namen. Wenn Du nur ein Set verwenden wirst, kannst Du dieses Feld leer lassen. Stattdessen wird automatisch "Shading configuration" verwendet.
 
 ## Beschattung
 
-<div><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-set-blind-de.png"></kbd></div>
+<div><kbd><img src="files/screenshot-node-config-set-blind-de.png"></kbd></div>
 
 | Parameter | Beschreibung | Standart-Wert |
 |-|-|-|
@@ -18,9 +18,10 @@ Das ist der Name, mit dem Du kein Konfigurations-Set identifizierst. Wenn Du mit
 
 ## Istposition Höhe
 
-<div><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-set-heightfeedback-de.png"></kbd></div>
+<div><kbd><img src="files/screenshot-node-config-set-heightfeedback-de.png"></kbd></div>
 
 Verwende diese Funktion, wenn Dein Antrieb die aktuelle Position zurückmeldet. Das bringt Dir folgende Vorteile:
+
 - Fahre die Positionen "Geschlossen", "Schatten" und "Offen" nacheinander (je nach aktueller Position) mit einer kurzen Betätigung des jeweiligen Tasters an.
 - Die Antriebsfahrzeit wird überwacht (s. Option "Maximale Fahrdauer"), um so Blockaden zu erkennen.
 - Wenn die Option "Fensterschalter" aktiviert ist, findest Du dort zusätzlich die Option "Bewahre Schatten-Position".
@@ -35,7 +36,7 @@ Verwende diese Funktion, wenn Dein Antrieb die aktuelle Position zurückmeldet. 
 
 ## Taster
 
-<div><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-set-pushbutton-de.png"></kbd></div>
+<div><kbd><img src="files/screenshot-node-config-set-pushbutton-de.png"></kbd></div>
 
 Ein verbundener Taster muss eine Nachricht senden, deren `msg.payload` den Wert `true` bei gedrücktem bzw. `false` bei losgelassenem Tastendruck enthält. `msg.topic` kann konfiguriert werden. Wenn Du keinen Taster hast, kannst Du diesen Bereich ignorieren.
 
@@ -49,7 +50,7 @@ Mehr zur Bedienung über Taster erfährst Du im Kapitel [1.1. Bedienung mit Tast
 
 ## Positionsbefehle
 
-<div><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-set-positioncommands-de.png"></kbd></div>
+<div><kbd><img src="files/screenshot-node-config-set-positioncommands-de.png"></kbd></div>
 
 Positionsbefehle lassen den Antrieb in eine der drei definierten Positionen fahren (offen/schatten/zu). `msg.payload` wird ignoriert, solange `msg.topic` einen der folgenden Werte enthält.
 
@@ -62,9 +63,10 @@ Positionsbefehle lassen den Antrieb in eine der drei definierten Positionen fahr
 
 ## Ausgänge
 
-<div><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-set-outputs-de.png"></kbd></div>
+<div><kbd><img src="files/screenshot-node-config-set-outputs-de.png"></kbd></div>
 
 Der Node hat verschiedene Ausgänge. Drei stehen für den Tippbetrieb zur Verfügung: Open, close und stop. Diese werden verwendet, um den Antrieb per Tastendruck in Bewegung zu versetzen und wiederum anzuhalten.
+
 - Eine lange Betätigung des "Öffnen"-Tasters wird den Ausgang "open" ansteuern.
 - Eine lange Betätigung des "Schließen"-Tasters wird den Ausgang "close" ansteuern.
 - Das Loslassen eines der betätigten Tasters nach langer Betätigung wird den Ausgang "stop" ansteuern.
@@ -79,7 +81,7 @@ Konfiguriere das `msg.payload` eines jeden Ausgangs.
 
 ## Automatik
 
-<div><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-set-automatic-de.png"></kbd></div>
+<div><kbd><img src="files/screenshot-node-config-set-automatic-de.png"></kbd></div>
 
 Das Automatisieren einer Beschattung kann bei manchen Installationen erwünscht sein. Mit den unten stehenden Parametern kannst Du ein automatisches Verhalten aktivieren und beeinflussen.
 
@@ -91,7 +93,7 @@ Das Automatisieren einer Beschattung kann bei manchen Installationen erwünscht 
 
 ## Fensterschalter
 
-<div><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-set-windowswitch-de.png"></kbd></div>
+<div><kbd><img src="files/screenshot-node-config-set-windowswitch-de.png"></kbd></div>
 
 Wenn Du einen Fensterschalter hast, kannst Du hier angeben, wie die Nachricht dieses Schalters erwartet wird. Mit diesem und zusätzlichen Sicherheitseinstellungen kannst Du das automatische Verfahren des Antriebs beeinflussen.
 
@@ -107,7 +109,7 @@ Wenn Du einen Fensterschalter hast, kannst Du hier angeben, wie die Nachricht di
 
 ## Sicherheit
 
-<div><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-set-security-de.png"></kbd></div>
+<div><kbd><img src="files/screenshot-node-config-set-security-de.png"></kbd></div>
 
 *Diese Sektion ist nur verfügbar, wenn die beiden Optionen "Istposition Höhe" und "Fensterschalter" aktiviert sind.*
 
@@ -121,7 +123,7 @@ Diese Parameter sind wichtig, um Unfälle zu vermeiden und zu verhindern, dass D
 
 ## Ereignisse
 
-<div><kbd><img src="https://github.com/danube/node-red-contrib-smarthome-shading/blob/master/files/screenshot-node-config-set-events-de.png"></kbd></div>
+<div><kbd><img src="files/screenshot-node-config-set-events-de.png"></kbd></div>
 
 ### Reaktiviere Automatik Ereignisse
 

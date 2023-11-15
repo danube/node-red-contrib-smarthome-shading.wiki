@@ -1,4 +1,5 @@
 # Warnungen (Wxxx)
+
 | Code | Kurzbezeichnung | Beschreibung |
 |-|-|-|
 | W001 | Cannot restore sensor states | Im Betrieb empfängt der Node Sensordaten und legt diese im lokalen Speicher ab. Dieser Speicher geht verloren, wenn der Node (oder Node-RED) neugestartet wird. Anschließend sind die Sensordaten unbekannt. Um das zu lösen, hat Node-RED das Speichern des Context-Stores mit der Option "localfilesystem" eingeführt. Mit dieser Option wird der Speicher permanent in Dateiform abgespeichert. Bei einem Neustart wird diese Datei eingelesen, somit stehen die zuvor gespeicherten Daten wieder zur Verfügung. [Erfahre hier, wie Du diese Option aktivierst](https://nodered.org/docs/user-guide/context#saving-context-data-to-the-file-system) |
@@ -10,12 +11,14 @@
 | W007 | Unknown actual position | Du hast konfiguriert, dass der Node eine Istposition vom Antrieb erwartet (Konfigurationsparameter: "Topic: Istposition"). Bis zu diesem Zeitpunkt wurde keine Istposition empfangen. Die getroffenen Sicherheitseinstellungen sehen vor, dass der Antrieb in jeder Situation verfahren darf. Allerdings erhältst Du diese Warnung, bis eine gültige Istposition eingegangen ist. Optional kannst Du mit der Einstellung "Disabled" einstellen, dass keine Istposition erwartet wird. |
 | W008 | Unknown or invalid window State. Nothing will happen. | In den Einstellungen hast Du einen Fensterschalter konfiguriert. Um ein ordnungsgemäßes Verfahren des Antriebs zu gewährleisten, muss die Fensterposition bekannt sein. Um eine Gefahr zu vermeiden, wird aus sicherheitstechnischen Gründen der Antrieb nur aufwärts, nicht jedoch abwärts fahren. Du erhältst diese Warnung, bis eine gültige Fensterposition bekannt ist. Optional kannst Du den Fensterschalter in der Konfiguration deaktivieren. |
 | W009 | Height runtime elapsed | Du hast die Option "Istposition Höhe" in der Konfiguration aktiviert und eine maximale Fahrdauer festgelegt. Eine Sollposition wurde an den Antrieb gesendet, dieser hat jedoch nicht innerhalb der konfigurierten Zeit eine neue Istposition zurückgemeldet. Stelle sicher, dass die eingestellte maximale Fahrdauer ausreicht, der Antrieb nicht blockiert ist und die Istposition korrekt vom Node empfangen wird. |
+
 # Errors (Exxx)
+
 | Code | Short title | Long description |
 |-|-|-|
-| E001 | invalid setposHeight type ('type') [caller] | Die Sollposition sollte vom Datentyp ´number´ sein. Aus irgendeinem Grund ist das nicht der Fall (anstelle von ´'type'´ wird der empfangene Datentyp angezeigt). Wende Dich bitte an den Entwickler. |
-| E002 | negative setposHeight ('value') [caller] | Die Sollposition muss positiv sein. Aus irgendeinem Grund ist das nicht der Fall (anstelle von ´'value'´ wird der empfangene Wert angezeigt). Bitte wende Dich an den Entwickler. |
-| E003 | setposHeight above 100 ('value') [caller] | Die Sollposition darf nicht größer als 100 sein. Aus irgendeinem Grund ist das der Fall (anstelle von ´'value'´ wird der empfangene Wert angezeigt). Bitte wende Dich an den Entwickler. |
+| E001 | invalid setposHeight type ('type') `[caller]` | Die Sollposition sollte vom Datentyp ´number´ sein. Aus irgendeinem Grund ist das nicht der Fall (anstelle von ´'type'´ wird der empfangene Datentyp angezeigt). Wende Dich bitte an den Entwickler. |
+| E002 | negative setposHeight ('value') `[caller]` | Die Sollposition muss positiv sein. Aus irgendeinem Grund ist das nicht der Fall (anstelle von ´'value'´ wird der empfangene Wert angezeigt). Bitte wende Dich an den Entwickler. |
+| E003 | setposHeight above 100 ('value') `[caller]` | Die Sollposition darf nicht größer als 100 sein. Aus irgendeinem Grund ist das der Fall (anstelle von ´'value'´ wird der empfangene Wert angezeigt). Bitte wende Dich an den Entwickler. |
 | E004 | Suntimes calculator broken | Die externe Bibliothek ["suncalc"](https://www.npmjs.com/package/suncalc) wird geladen, um sonnenrelevante Berechnungen durchzuführen. Diese Funktion hat keine gültigen Werte geliefert. Bitte wende Dich an den Entwickler. |
 | E005 | Undefined hardlock type | Der Datentyp der Sperre (hardlock) kann in der Node Konfiguration definiert werden. Zur Auswahl stehen "Disabled", "Flow" und "Global". Diese Fehlermeldung erscheint, wenn der Node einen anderen Datentyp zur Bearbeitung erhalten hat (was nicht möglich sein sollte). Bitte wende Dich an den Entwickler. |
 | E006 | Cannot find valid sunrise or sunset times | Die externe Bibliothek ["suncalc"](https://www.npmjs.com/package/suncalc) wird geladen, um die Berechnung von Sonnenaufgang und -untergang zu berechnen. Diese Funktion hat keine gültigen Werte geliefert. Bitte wende Dich an den Entwickler. |
