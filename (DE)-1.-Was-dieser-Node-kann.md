@@ -20,8 +20,8 @@ Die meisten Parameter sind in den sogenannten "shading configuration" Parameter 
 <div><kbd><a href="files/screenshot-node-config-set-all-de.png"><img src="files/screenshot-node-config-set-all-de.png" height="1000"></a></kbd></div>
 Du kannst mehrere solcher Parameter-Sets erstellen und diese dann unterschiedlichen Nodes zuweisen.
 
-- [Erfahre mehr über die Node Parameter]((DE)-2.-node)
-- [Erfahre mehr über die shading configuration Parameter]((DE)-3.-Konfiguration)
+- [Erfahre mehr über die Node Parameter]((DE)-2.-Node-einrichten)
+- [Erfahre mehr über die shading configuration Parameter]((DE)-3.-Konfiguration-und-Parameter)
 
 # Warnungs- und Fehlercodes
 

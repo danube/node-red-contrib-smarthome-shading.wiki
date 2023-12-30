@@ -14,8 +14,8 @@ Most parameters are collected in a parameter set called "shading configuration".
 <div><kbd><a href="files/screenshot-node-config-set-all-en.png"><img src="files/screenshot-node-config-set-all-en.png" height="1000"></a></kbd></div>
 You can create multiple such shading configuration sets and then assign various shading nodes.
 
-- [Learn here about the node parameters]((EN)-2.-node)
-- [Learn here about the shading configuration parameters]((EN)-3.-Configuration)
+- [Learn here about the node parameters]((EN)-2.-Setting-up-the-node)
+- [Learn here about the shading configuration parameters]((EN)-3.-Configuration-and-parameters)
 
 # Warning and error codes
 
